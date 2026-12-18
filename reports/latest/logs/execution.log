@@ -1,6 +1,6 @@
-[2026-12-16 13:03:18.432] [INFO ] Excel saved: ../automation/Test/Excel/Automation_Test_Report.xlsx
-[2026-12-16 13:03:18.864] [INFO ] Excel saved: ../automation/Test/Excel/Passed_Test_Cases.xlsx
-[2026-12-16 13:03:18.890] [INFO ] Excel saved: ../automation/Test/Excel/Failed_Test_Cases.xlsx
-[2026-12-16 13:03:18.918] [INFO ] Excel saved: ../automation/Test/Excel/Execution_Summary.xlsx
-[2026-12-16 13:03:18.922] [INFO ] Excel reports generated in: ../automation/Test/Excel
-[2026-12-16 13:03:18.950] [INFO ] HTML reports generated in: ../automation/Test/HTML
+[2026-12-18 07:33:56.665] [INFO ] Excel saved: ../automation/Test/Excel/Automation_Test_Report.xlsx
+[2026-12-18 07:33:57.086] [INFO ] Excel saved: ../automation/Test/Excel/Passed_Test_Cases.xlsx
+[2026-12-18 07:33:57.119] [INFO ] Excel saved: ../automation/Test/Excel/Failed_Test_Cases.xlsx
+[2026-12-18 07:33:57.148] [INFO ] Excel saved: ../automation/Test/Excel/Execution_Summary.xlsx
+[2026-12-18 07:33:57.152] [INFO ] Excel reports generated in: ../automation/Test/Excel
+[2026-12-18 07:33:57.180] [INFO ] HTML reports generated in: ../automation/Test/HTML
